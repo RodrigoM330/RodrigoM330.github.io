@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primer Proyecto con HTML y CSS</title>
+    <script src="https://kit.fontawesome.com/838108909a.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link id="tema" rel="stylesheet" href="css/azul.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+</head>
+<body>
+  <button id="btn-modo-oscuro">Modo Oscuro</button>
+  
+    <header class="encabezado">
+        	
+        <nav class="contenedor">
+            <div class="movil text-light text-center d-block w-100 d-lg-none" id="btn-menu">
+                <i class="fas fa-bars fa-2x"></i>
+      
+
+            </div>
+
+              <ul id="menu" class="menu d-none d-lg-flex flex-column flex-lg-row">
+                  <li><a class="menu-nav__item" href="#">Inicio</a></li>
+                  <li><a class="menu-nav__item" href="#noticias">Noticias <i class="fas fa-caret-down"></i></a>
+                    <ul class="submenu">
+                        <li><a href="#ultimas">Últimas</a></li>
+                        <li><a href="#top">Top</a></li>
+                    </ul>   
+                </li>
+                <li><a class="menu-nav__item" href="#galeria">Galeria</a></li>
+
+                  <li><a class="menu-nav__item" href="#comics">Comics</a>
+                </li>
+                  <li><a class="menu-nav__item" href="#peliculas">Películas</a></li>
+                  <li><a class="menu-nav__item" href="#series">Series</a></li>
+                  <li><a class="menu-nav__item" href="#personajes">Personajes <i class="fas fa-caret-down"></i></a>
+                    <ul class="submenu">
+                        <li><a href="#heroes">Héroes</a></li>
+                        <li><a href="#villanos">Villanos</a></li>
+                    </ul>    
+                </li>
+                  <li><a class="menu-nav__item" href="#productos">Productos</a></li>                
+                  <li><a class="menu-nav__item" href="#contactos">Contactos</a></li>
+
+               
+            </ul>
+        </nav>
+    
+    <div class="container">	
+			<div class="banner">
+				<section>
+					<h1 class="font48">Vengadores Unidos: La batalla final ha comenzado!</h1>
+					<p class="font18">Después de años de conflictos, sacrificios y pérdidas, los Vengadores se enfrentan al enemigo más poderoso del universo: Thanos. 
+        En esta épica conclusión, los héroes más poderosos de la Tierra deben unir fuerzas una vez más para restaurar el equilibrio y defender lo que queda de la humanidad.
+     </p>
+      <p class="font18">
+        Iron Man, Capitán América, Thor, la Capitana Marvel y muchos más se alzan en una última batalla que definirá el destino del universo.
+        ¿Estás listo para ser parte del desenlace más impactante del MCU?
+      </p>
+						<a class="cta-button" href="#">Ver ahora</a>
+				</section>
+			</div>
+		</div>
+</header>
+    <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/carrusel.jpg" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="img/carrusel2.jpg" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="img/slider.jpg" class="d-block w-100" alt="...">
+          </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+    <div id="sobremi" class="sobremi">
+        <h2 class="titulo">Sobre mi</h2>
+        <div class="col-12 d-lg-flex">
+            <p class="col-lg-6"> Somos una comunidad apasionada por el Universo Marvel, dedicada a compartir noticias, curiosidades, y todo lo relacionado con nuestros héroes y villanos favoritos. Desde los inicios de <strong>Marvel Comics en 1939</strong> hasta el fenómeno global del <strong>Marvel Cinematic Universe (MCU)</strong>, celebramos cada historia, cada personaje y cada batalla épica que ha marcado generaciones.
+      <br><br>
+      Nuestro objetivo es mantener viva la emoción por los cómics, películas, series y eventos que hacen del universo Marvel un lugar único. Aquí encontrarás desde los orígenes de <em>Spider-Man</em> y <em>Iron Man</em>, hasta las últimas teorías sobre <em>Loki</em>, <em>Doctor Strange</em> o los próximos vengadores.
+      <br><br>
+      Únete a nosotros y forma parte de esta gran familia de verdaderos creyentes. ¡Excelsior!</p>
+                <img src="img/heroes.png" alt="Sobre mi" class="img-fluid col-lg-6">
+        </div>
+    </div>
+    <section id="noticias" class="noticias">
+        <h2 class="titulo">Noticias</h2>
+                      <h2 class="titulo-menu" id="ultimas">Ultimas Noticias</h2>
+        <div class="d-block d-lg-flex">
+            <article class="col-lg-4 pt-3">
+                <img class="img-noticia" src="img/Noticia1.png" alt="Noticia1">
+                <h3 class="titulo-noticia">Jon Bernthal vuelve como Punisher en Spider‑Man</h3>
+                <p>Jon Bernthal retomará el rol de Punisher junto a Tom Holland en Spider‑Man: Brand New Day, que comenzará rodaje este verano en Inglaterra. 
+                    Su tono promete ser más oscuro, y Bernthal también coescribirá la película estreno para el 31 de julio de 2026</p>
+                <a class="link-noticias" href="#">Leer más...</a>
+            </article>
+            <article class="col-lg-4 pt-3">
+                <img class="img-noticia" src="img/Noticia2.jpg" alt="Noticia2">
+                <h3 class="titulo-noticia">Marvel filma en Windsor Great Park para Avengers: Doomsday</h3>
+                <p>Marvel paga millones para grabar escenas de Avengers: Doomsday en Windsor Great Park (Reino Unido), con la participación de Chris Hemsworth, 
+                    Tom Hiddleston e Ian McKellen en lo que promete ser un macro-producción para verano</p>
+                <a class="link-noticias" href="#">Leer más...</a>
+            </article>
+            <article class="col-lg-4 pt-3">
+                <img class="img-noticia" src="img/Noticia3.jpg" alt="Noticia3">
+                <h3 class="titulo-noticia">Rumores: Sabrina Carpenter como Dazzler en el MCU</h3>
+                <p>Se rumorea que Sabrina Carpenter podría interpretar a Dazzler. Su perfil como cantante y actriz 
+                    encaja con el personaje, especialmente ahora que los mutantes se integran al MCU; aún no hay confirmación oficial</p>
+                <a class="link-noticias" href="#">Leer más...</a>
+            </article>
+        </div>
+                      <h2 class="titulo-menu" id="top">Top Noticias</h2>
+           <div class="d-block d-lg-flex">
+            <article class="col-lg-4 pt-3">
+                <img class="img-noticia" src="img/Noticia4.jpg" alt="Noticia1">
+                <h3 class="titulo-noticia">Regreso de Elektra a los Vengadores tras 44 años</h3>
+                <p>Marvel sorprendió con el retorno de Elektra en Astonishing Avengers Infinity Comic #1, 
+                    uniéndose al Escuadrón de Respuesta liderado por Capitán América, marcando un hito en su arco de redención</p>
+                <a class="link-noticias" href="#">Leer más...</a>
+            </article>
+            <article class="col-lg-4 pt-3">
+                <img class="img-noticia" src="img/Noticia5.jpg" alt="Noticia2">
+                <h3 class="titulo-noticia">John Byrne revitaliza Los Cuatro Fantásticos en 1981</h3>
+               <p>
+                En julio de 1981, John Byrne asumió la serie de Los Cuatro Fantásticos, devolviendo profundidad a
+                 los personajes e incorporando elementos de ciencia ficción que rescataron la esencia original del equipo
+               </p>
+               <a class="link-noticias" href="#">Leer más...</a>
+            </article>
+            <article class="col-lg-4 pt-3">
+                <img class="img-noticia" src="img/Noticia6.jpg" alt="Noticia3">
+                <h3 class="titulo-noticia">El “Método Marvel” y su impacto cultural en los 60s</h3>
+                <p>
+                    Stan Lee instauró el revolucionario “método Marvel”: guion rápido, colaboración creativa y expansión constante,
+                     posicionando a Marvel como gigante cultural y contando con exposiciones globales sobre su legado .
+                </p>
+                <a class="link-noticias" href="#">Leer más...</a>
+            </article>
+        </div>
+    </section>
+    <div id="galeria" class="galeria">
+        <h2 class="titulo">Galeria de fotos</h2>
+        <div class="fotos">
+            <img src="img/Foto1.jpg" alt="Foto 1" class="col-lg-4 p-3">
+            <img src="img/Foto2.jpg" alt="Foto 2" class="col-lg-4 p-3">
+            <img src="img/Foto3.jpg" alt="Foto 3" class="col-lg-4 p-3">
+            <img src="img/Foto4.jpg" alt="Foto 4" class="col-lg-4 p-3">
+            <img src="img/Foto5.jpg" alt="Foto 5" class="col-lg-4 p-3">
+            <img src="img/Foto6.jpg" alt="Foto 6" class="col-lg-4 p-3">
+        </div>
+    </div>
+<!-- para zoom de imagen -->
+<div id="modal-zoom" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background-color:rgba(0,0,0,0.9); justify-content:center; align-items:center; z-index:9999;">
+    <img id="modal-img" src="" alt="Zoom" style="max-width:90%; max-height:90%; border-radius:10px; transition: transform 0.3s ease;" />
+</div>
+
+
+<section class="personajes">
+  <h2 class="titulo" id="comics">Comics</h2>
+  <div class="grid-personajes">
+    <div class="personaje">
+      <img src="img/tarjeta/1a.jpg" alt="Spider-Man">
+      <h4>Spider-Man</h4>
+      <p>Spider-Man, creado por Stan Lee y Steve Ditko en 1962, es uno de los héroes más icónicos de Marvel. 
+            Peter Parker, un estudiante con habilidades arácnidas, lucha contra el crimen mientras enfrenta retos personales.
+        </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/2a.jpg" alt="Hulk">
+      <h4>Hulk</h4>
+        <p>
+            Hulk, creado en 1962 por Stan Lee y Jack Kirby, es la forma poderosa de Bruce Banner, 
+            un científico que se transforma cuando se enfurece. Representa la lucha entre la ira y el control.
+        </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/3a.jpg" alt="Mister Fantastic">
+      <h4>Mister Fantastic</h4>
+        <p>
+           Reed Richards, o Mister Fantastic, líder de los Cuatro Fantásticos, debutó en 1961. Tiene la habilidad 
+           de estirar su cuerpo y es un genio científico que enfrenta amenazas cósmicas junto a su familia.
+        </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/4a.jpg" alt="The Thing">
+      <h4>The Thing</h4>
+      <p>
+        Ben Grimm, conocido como The Thing, es uno de los miembros fundadores de los Cuatro Fantásticos. Tras una exposición a radiación cósmica, 
+        su cuerpo se transforma en una roca naranja con fuerza sobrehumana. Creado por Stan Lee y Jack Kirby en 1961.
+      </p>
+    </div>
+  </div>
+    <div class="grid-personajes">
+    <div class="personaje">
+      <img src="img/tarjeta/5a.jpg" alt="Human Torch">
+      <h4>Human Torch</h4>
+        <p>
+            Johnny Storm, también parte de los Cuatro Fantásticos, puede generar y controlar fuego, volando y lanzando llamas. 
+            Fue creado por Stan Lee y Jack Kirby en 1961, siendo un personaje clave en el universo Marvel.
+        </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/6a.jpg" alt="Invisible Woman">
+      <h4>Invisible Woman</h4>
+    <p>
+        Susan Storm, hermana de Johnny Storm, tiene el poder de volverse invisible y crear campos de fuerza.
+        Fundadora de los Cuatro Fantásticos, fue creada por Stan Lee y Jack Kirby en 1961.
+    </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/7a.jpg" alt="Capitán América">
+      <h4>Capitán América</h4>
+      <p>
+        Steve Rogers, un soldado de la Segunda Guerra Mundial, recibe un suero que lo convierte en el 
+        supersoldado Capitán América. Simboliza el heroísmo y patriotismo, creado por Joe Simon y Jack Kirby en 1941
+      </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/8a.jpg" alt="Iron Man">
+      <h4>Iron Man</h4>
+      <p>
+        Tony Stark, un millonario y genio inventor, crea una armadura avanzada para salvar su vida y combatir el mal. Es uno de los pilares de Marvel desde su debut en 1963,
+         creado por Stan Lee, Larry Lieber, Don Heck y Jack Kirby.
+      </p>
+    </div>
+  </div>
+    <div class="grid-personajes">
+    <div class="personaje">
+      <img src="img/tarjeta/9a.jpg" alt="Thor">
+      <h4>Thor</h4>
+      <p>
+        Thor Odinson es el dios nórdico del trueno, portador del martillo Mjolnir, 
+        con poderes divinos y fuerza sobrehumana. Creado por Stan Lee, Larry Lieber y Jack Kirby en 1962.
+      </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/10a.jpg" alt="Captain Marvel">
+      <h4>Captain Marvel</h4>
+      <p>
+        Carol Danvers, ex piloto de la Fuerza Aérea, adquiere poderes cósmicos tras un accidente con tecnología alienígena. 
+        Es una de las heroínas más poderosas de Marvel, creada en 1968.
+      </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/11a.jpg" alt="Doctor Strange">
+      <h4>Doctor Strange</h4>
+      <p>
+        Stephen Strange, un ex neurocirujano, se convierte en el Hechicero Supremo tras aprender artes místicas 
+        para proteger el mundo de amenazas mágicas. Creado por Stan Lee y Steve Ditko en 1963.
+      </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/12a.jpg" alt="Daredevil">
+      <h4>Daredevil</h4>
+      <p>Matt Murdock, abogado ciego con sentidos amplificados, lucha contra el crimen en Hell’s Kitchen como Daredevil. 
+        Creado por Stan Lee y Bill Everett en 1964.</p>
+    </div>
+  </div>
+    <div class="grid-personajes">
+    <div class="personaje">
+      <img src="img/tarjeta/13a.jpg" alt="Black Panther">
+      <h4>Black Panther</h4>
+        <p>
+            T’Challa, rey de Wakanda, usa tecnología avanzada y su entrenamiento como guerrero para proteger 
+            su nación y al mundo. Creado por Stan Lee y Jack Kirby en 1966.
+        </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/14a.jpg" alt="The Falcon">
+      <h4>The Falcon</h4>
+      <p>
+        Sam Wilson, aliado cercano del Capitán América, 
+        tiene un traje con alas mecánicas que le permiten volar y luchar por la justicia. Creado en 1969
+      </p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/15a.jpg" alt="The Silver Surfer">
+      <h4>The Silver Surfer</h4>
+      <p>Norrin Radd, antes habitante de Zenn-La, se convierte en heraldo de Galactus con el 
+        poder cósmico de viajar por el espacio en su tabla. Creado por Stan Lee y Jack Kirby en 1966.</p>
+    </div>
+    <div class="personaje">
+      <img src="img/tarjeta/16a.jpg" alt="Ghost Rider">
+      <h4>Ghost Rider</h4>
+      <p>
+        Johnny Blaze hace un pacto demoníaco que lo transforma en Ghost Rider, 
+        un espíritu vengador con calavera en llamas y poderes infernales. Creado por Gary Friedrich y Mike Ploog en 1972.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section id="peliculas" class="peliculas">
+  <h2 class="titulo">Películas del Universo Marvel por Fases</h2>
+  <table class="tabla-mcu">
+    <thead>
+      <tr>
+        <th>Fase</th>
+        <th>Películas</th>
+        <th>Año</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Fase 1</td>
+        <td>Iron Man, The Incredible Hulk, Iron Man 2, Thor, Captain America: The First Avenger, The Avengers</td>
+        <td>2008-2012</td>
+      </tr>
+      <tr>
+        <td>Fase 2</td>
+        <td>Iron Man 3, Thor: The Dark World, Captain America: The Winter Soldier, Guardians of the Galaxy, Avengers: Age of Ultron, Ant-Man</td>
+        <td>2013-2015</td>
+      </tr>
+      <tr>
+        <td>Fase 3</td>
+        <td>Captain America: Civil War, Doctor Strange, Guardians of the Galaxy Vol. 2, Spider-Man: Homecoming, Thor: Ragnarok, Black Panther, Avengers: Infinity War, Ant-Man and the Wasp, Captain Marvel, Avengers: Endgame, Spider-Man: Far From Home</td>
+        <td>2016-2019</td>
+      </tr>
+      <tr>
+        <td>Fase 4</td>
+        <td>Black Widow, Shang-Chi and the Legend of the Ten Rings, Eternals, Spider-Man: No Way Home, Doctor Strange in the Multiverse of Madness, Thor: Love and Thunder</td>
+        <td>2021-2022</td>
+      </tr>
+    <tr>
+        <td>Fase 5</td>
+        <td>Ant-Man and the Wasp: Quantumania, Guardians of the Galaxy Vol. 3, The Marvels, Blade (próxima), Deadpool 3 (próxima)</td>
+        <td>2023-2024</td>
+      </tr>
+      <tr>
+        <td>Fase 6</td>
+        <td>Fantastic Four (próxima), Avengers: The Kang Dynasty (próxima), Avengers: Secret Wars (próxima)</td>
+        <td>2025-2026 (estimado)</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="series" class="series">
+  <h2 class="titulo">Series del Universo Marvel</h2>
+  <table class="tabla-mcu">
+    <thead>
+      <tr>
+        <th>Fase</th>
+        <th>Series</th>
+        <th>Año</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Fase 4</td>
+        <td>
+          WandaVision, The Falcon and the Winter Soldier, Loki, What If...?, Hawkeye, Ms. Marvel, Moon Knight, She-Hulk
+        </td>
+        <td>2021-2022</td>
+      </tr>
+      <tr>
+        <td>Fase 5</td>
+        <td>
+          Secret Invasion, Echo, Loki Temporada 2, Ironheart, Agatha: Coven of Chaos (próxima)
+        </td>
+        <td>2023-2024</td>
+      </tr>
+      <tr>
+        <td>Fase 6</td>
+        <td>
+          Daredevil: Born Again (próxima), Wonder Man (próxima), Armor Wars (próxima)
+        </td>
+        <td>2024-2025 (estimado)</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+<div class="votacion">
+  <h4> ¿Quién es tu personaje favorito?</h4>
+  <div class="botones-votacion">
+    <button data-id="ironman" class=" btn-voto btn-ironman">Iron Man</button>
+    <button data-id="capitanamerica" class="btn-voto btn-capitanamerica">Capitan America</button>
+    <button data-id="spiderman" class="btn-voto btn-spiderman">Spider-Man</button>
+    <button data-id="thor" class="btn-voto btn-thor">Thor</button>
+    <button data-id="hulk" class="btn-voto btn-hulk">Hulk</button>
+  </div>
+  <p id="resultado">Iron Man: 0, Capitan America: 0, Spider-Man: 0, Thor: 0,Hulk:0</p>
+</div>
+
+
+
+  <h1 class="titulo" id="personajes">Personajes Marvel</h1>
+<!-- Buscador para personajes -->
+<div style="max-width: 600px; margin: 30px auto; text-align: center;">
+  <input id="buscador-personajes" type="text" placeholder="Buscar personajes..." style="width: 100%; padding: 10px; font-size: 1.1em;"/>
+</div>
+
+    <h2 class="titulo-menu" id="heroes">HEROES - X-Men</h2>
+
+    <section class="contenedor-heroe">
+        <div class="heroe-villano">
+            <img src="img/imagen_0.jpg" alt="100px">
+            <h3>lobezno</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/imagen_1.png" alt="100px">
+            <h3>gymenta</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/imagen_2.png" alt="100px">
+            <h3>fenix</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/imagen_3.png" alt="100px">
+            <h3>bestia</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/imagen_4.png" alt="100px">
+            <h3>ciclope</h3>
+        </div>
+
+        <div class="heroe-villano">
+            <img src="img/imagen_5.png" alt="100px">
+            <h3>magneto</h3>
+        </div>
+</section>
+    <h2 class="titulo-menu" id="heroes">HEROES - Avengers</h2>
+
+<section class="alex contenedor-imagenes">
+        <div class="heroe-villano">
+            <img src="img/thor.jpg" alt="100px">
+            <h3>Thor</h3>
+        </div>
+
+        <div class="heroe-villano">
+            <img src="img/hulk.jpg" alt="100px">
+            <h3>Hulk</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/spiderman.jpg" alt="100px">
+            <h3>Spider Man</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/ironman.jpg" alt="100px">
+            <h3>Iron Man</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/capamerica.png" alt="100px">
+            <h3>Capitan America</h3>
+        </div>
+          <div class="heroe-villano">
+            <img src="img/docStrange.jpg" alt="100px">
+            <h3>Doctor Strange</h3>
+        </div>
+    </section>
+
+    <h2 class="titulo-menu" id="villanos">Villanos - X-Men</h2>
+
+<section class="alex contenedor-imagenes">
+        <div class="heroe-villano">
+            <img src="img/magneto.jpg" alt="100px">
+            <h3>Magneto</h3>
+        </div>
+
+        <div class="heroe-villano">
+            <img src="img/Apocalypse.jpg" alt="100px">
+            <h3>Apocalypse</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/descarga.webp" alt="100px">
+            <h3>Mister Sinister</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/Juggernaut.webp" alt="100px">
+            <h3>Juggernaut</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/CSabretooth.webp" alt="100px">
+            <h3>Sabretooth</h3>
+        </div>
+          <div class="heroe-villano">
+            <img src="img/Shadow King.webp" alt="100px">
+            <h3>Shadow King</h3>
+        </div>
+    </section>
+        <h2 class="titulo-menu" id="villanos">Villanos - Avengers</h2>
+
+
+<section class="alex contenedor-imagenes">
+        <div class="heroe-villano">
+            <img src="img/Thanos.webp" alt="100px">
+            <h3>Thanos</h3>
+        </div>
+
+        <div class="heroe-villano">
+            <img src="img/Ultron.webp" alt="100px">
+            <h3>Ultron</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/Loki.webp" alt="100px">
+            <h3>Loki</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/Red Skull.webp" alt="100px">
+            <h3>Red Skull</h3>
+        </div>
+        <div class="heroe-villano">
+            <img src="img/Dark Phoenix.webp" alt="100px">
+            <h3>Dark Phoenix</h3>
+        </div>
+          <div class="heroe-villano">
+            <img src="img/Sentinels.webp" alt="100px">
+            <h3>Sentinels</h3>
+        </div>
+    </section>
+  </div>
+
+<!-- Contenedor carrito -->
+   <h1 class="titulo" id="productos">Productos</h1>
+<div id="carrito"style="max-width: 600px; margin: 30px auto; border: 1px solid #ddd; padding: 15px; border-radius: 10px;">
+  <h2>Carrito de Compras</h2>
+    <ul id="carrito-lista" style="list-style:none; padding-left: 0;"></ul>
+
+  <div id="item-carrito"></div>
+  <p>Total: $<span id="total">0</span></p>
+  <button class="carrito" onclick="vaciarCarrito()">Vaciar carrito</button>
+</div>
+<div class="productos">
+  <div class="producto">
+        <img src="https://cdn-ssl.s7.shopdisney.com/is/image/DisneyShopping/1713047620294-3?fmt=webp&qlt=70&wid=2000&hei=2000" alt="Figura Iron Man" />
+    <h3>Figura Iron Man</h3>
+    <p>Figura de acción detallada de Iron Man.</p>
+    <p>$50.80</p>
+    <button class="btn-carrito" onclick="agregarProducto('Iron Man', 50.80)">Agregar</button>
+  </div>
+  <div class="producto">
+        <img src="https://cdn-ssl.s7.shopdisney.com/is/image/DisneyShopping/1713047620293?fmt=webp&qlt=70&wid=1216&hei=1216" alt="Figura Spider-Man" />
+
+     <h3>Figura Spider-Man</h3>
+    <p>Figura con pose clásica de Spider-Man.</p>
+    <p>$49.99</p>
+    <button class="btn-carrito" onclick="agregarProducto('Spider-Man', 49.99)">Agregar</button>
+  </div>
+    <div class="producto">
+        <img src="https://cdn-ssl.s7.shopdisney.com/is/image/DisneyShopping/1714058290312?fmt=webp&qlt=70&wid=2000&hei=2000" alt="Martillo de Thor" />
+    <h3>Martillo Mjolnir</h3>
+    <p>inflable iluminado de Thor con efectos de sonido.</p>
+    <p>$29.99</p>
+    <button class="btn-carrito" onclick="agregarProducto('Martillo Mjolnir', 29.99)">Agregar</button>
+  </div>  <div class="producto">
+        <img src="https://cdn-ssl.s7.shopdisney.com/is/image/DisneyShopping/1714048380307?fmt=webp&qlt=70&wid=2000&hei=2000" alt="Hulk" />
+    <h3> Puños de Hulk </h3>
+    <p>Juego de Puños de Hulk Gamma Smash</p>
+    <p>$32.99</p>
+    <button class="btn-carrito" onclick="agregarProducto('Puños de Hulk', 32.99)">Agregar</button>
+  </div>
+</div>
+
+
+
+ <iframe width="100%" height="520" src="https://www.youtube.com/embed/2xomWWncop0?si=ZfR7ysXtqnFChTFg&amp;start=25" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+ <!-- CONTACTOS -->
+<section id="contactos" class="contactos">
+  <h2 class="titulo">Contáctanos</h2>
+
+  <div class="contenedor-contacto">
+    <!-- Formulario -->
+    <div class="form-contacto">
+      <form id="form-contacto">
+        <label for="nombre">Nombre Completo</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo Electrónico</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label for="consulta">Mensaje</label>
+        <textarea id="consulta" name="consulta" rows="5" required></textarea>
+
+        <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+      </form>
+    </div>
+
+    <!-- Información de contacto -->
+    <div class="info-contacto">
+      <h4>Oficina Central</h4>
+      <p><strong>Dirección:</strong> Av. 9 de abril Nro 0000 Z. Faro Murillo</p>
+      <p><strong>Teléfonos:</strong> (591) 2222222 | (591) 2333333</p>
+      <p><strong>Email:</strong> rodrigomamaniv@gmail.com</p>
+
+      <!-- Mapa de Google embebido -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.3247839699125!2d-68.15497202503524!3d-16.509693084235398!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915edf84f4bb0957%3A0xa91b39e7a6c9a4d7!2sInstituto%20Tecnol%C3%B3gico%20Marcelo%20Quiroga%20Santa%20Cruz!5e0!3m2!1ses-419!2sbo!4v1757838039111!5m2!1ses-419!2sbo" width="100%" height="80%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- PIE DE PÁGINA -->
+<footer class="piepagina">
+  <div class="footer-contenido">
+    <small>&copy; 2025, Todos los derechos reservados - Rodrigo Mamani Vargas</small>
+    <div class="redes-sociales">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+
+    <a href="#" class="boton-arriba" title="Ir arriba"> <i class="fas fa-arrow-up"></i></a>
+
+</body>
+</html>
